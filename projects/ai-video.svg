@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480" role="img" aria-label="Generación de vídeo local: guiones por planos y montaje">
+  <defs>
+    <linearGradient id="vid-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a2a2f"/>
+      <stop offset="1" stop-color="#21161a"/>
+    </linearGradient>
+    <pattern id="vid-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#ffffff" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="vid-frame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0a4ad" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#f0a4ad" stop-opacity=".04"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="480" fill="url(#vid-bg)"/>
+  <rect width="720" height="480" fill="url(#vid-grid)"/>
+  <g>
+    <g transform="translate(88 84)">
+      <rect width="152" height="270" rx="12" fill="#171014" stroke="#f0a4ad" stroke-opacity=".3"/>
+      <rect x="10" y="10" width="132" height="250" rx="7" fill="url(#vid-frame)"/>
+      <path d="M56 118v42l36-21z" fill="#f0a4ad"/>
+      <path d="M28 236h96" stroke="#f0a4ad" stroke-opacity=".4"/>
+      <text x="76" y="258" fill="#f0a4ad" font-size="10" font-family="'DM Mono', ui-monospace, monospace" text-anchor="middle">01 / 09:16</text>
+    </g>
+    <g transform="translate(284 84)">
+      <rect width="152" height="270" rx="12" fill="#171014" stroke="#f0a4ad" stroke-opacity=".55"/>
+      <rect x="10" y="10" width="132" height="250" rx="7" fill="url(#vid-frame)"/>
+      <path d="M28 76h96M28 94h74M28 112h86" stroke="#f0a4ad" stroke-opacity=".55" stroke-width="2"/>
+      <path d="M32 174h88M32 192h60M32 210h76" stroke="#f0a4ad" stroke-opacity=".3" stroke-width="2"/>
+      <text x="76" y="258" fill="#f0a4ad" font-size="10" font-family="'DM Mono', ui-monospace, monospace" text-anchor="middle">02 / 09:16</text>
+    </g>
+    <g transform="translate(480 84)">
+      <rect width="152" height="270" rx="12" fill="#171014" stroke="#f0a4ad" stroke-opacity=".3"/>
+      <rect x="10" y="10" width="132" height="250" rx="7" fill="url(#vid-frame)"/>
+      <circle cx="76" cy="120" r="24" fill="none" stroke="#f0a4ad" stroke-opacity=".6"/>
+      <path d="M70 112v16l12-8z" fill="#f0a4ad"/>
+      <path d="M28 236h96" stroke="#f0a4ad" stroke-opacity=".4"/>
+      <text x="76" y="258" fill="#f0a4ad" font-size="10" font-family="'DM Mono', ui-monospace, monospace" text-anchor="middle">03 / 09:16</text>
+    </g>
+    <g stroke="#f0a4ad" stroke-opacity=".35" stroke-width="1.4">
+      <path d="M240 118h34M436 118h34"/>
+      <path d="M240 322h310"/>
+    </g>
+    <g fill="#f0a4ad">
+      <circle cx="250" cy="118" r="3"/><circle cx="446" cy="118" r="3"/>
+      <rect x="250" y="316" width="86" height="12" rx="2" opacity=".8"/>
+      <rect x="340" y="316" width="128" height="12" rx="2" opacity=".42"/>
+    </g>
+    <text x="632" y="328" fill="#f0a4ad" font-size="11" font-family="'DM Mono', ui-monospace, monospace" text-anchor="middle">MP4</text>
+  </g>
+  <g font-family="'DM Mono', ui-monospace, monospace" fill="#ffffff" opacity=".34" font-size="11" letter-spacing="2.4">
+    <text x="34" y="40">VÍDEO LOCAL</text>
+    <text x="686" y="448" text-anchor="end">PLANOS · TTS · FFMPEG</text>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480" role="img" aria-label="Destilación de modelos: de 27B a un modelo local">
+  <defs>
+    <linearGradient id="dist-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a2142"/>
+      <stop offset="1" stop-color="#171326"/>
+    </linearGradient>
+    <pattern id="dist-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#ffffff" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <filter id="dist-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="720" height="480" fill="url(#dist-bg)"/>
+  <rect width="720" height="480" fill="url(#dist-grid)"/>
+  <g fill="#c5b4f4">
+    <g opacity=".9">
+      <circle cx="112" cy="126" r="5"/><circle cx="176" cy="98" r="5"/><circle cx="240" cy="128" r="5"/>
+      <circle cx="104" cy="204" r="5"/><circle cx="184" cy="188" r="5"/><circle cx="248" cy="212" r="5"/>
+      <circle cx="124" cy="282" r="5"/><circle cx="196" cy="268" r="5"/><circle cx="252" cy="296" r="5"/>
+    </g>
+    <g fill="none" stroke="#c5b4f4" stroke-opacity=".28" stroke-width="1.2">
+      <path d="M112 126 470 236M176 98 470 236M240 128 470 236M104 204 470 236M184 188 470 236M248 212 470 236M124 282 470 236M196 268 470 236M252 296 470 236"/>
+    </g>
+    <g transform="translate(470 236)">
+      <path d="M0-48 42-24 42 24 0 48-42 24-42-24Z" fill="none" stroke="#e9e3ff" stroke-width="2.4" filter="url(#dist-glow)"/>
+      <path d="M0-22 20-11 20 11 0 22-20 11-20-11Z" fill="#c5b4f4" opacity=".55"/>
+      <circle r="6" fill="#fff"/>
+    </g>
+    <g font-family="'DM Mono', ui-monospace, monospace" font-size="16" letter-spacing="2">
+      <text x="92" y="352" fill="#c5b4f4" opacity=".72">27B · TEACHER</text>
+      <text x="462" y="352" fill="#f4f0ff" text-anchor="middle">LOCAL</text>
+      <text x="462" y="376" fill="#c5b4f4" opacity=".7" text-anchor="middle">MLX · 4-BIT</text>
+    </g>
+    <path d="M306 236h64" stroke="#c5b4f4" stroke-opacity=".5" stroke-width="1.2" stroke-dasharray="4 6"/>
+    <path d="m360 230 8 6-8 6" fill="none" stroke="#c5b4f4" stroke-width="1.6"/>
+  </g>
+  <g font-family="'DM Mono', ui-monospace, monospace" fill="#ffffff" opacity=".34" font-size="11" letter-spacing="2.4">
+    <text x="34" y="40">DESTILACIÓN</text>
+    <text x="686" y="448" text-anchor="end">V / DATASETS · QLORA · SOUP</text>
+  </g>
+</svg>

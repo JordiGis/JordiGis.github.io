@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480" role="img" aria-label="Generación de voz local con clonación zero-shot">
+  <defs>
+    <linearGradient id="voz-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a2e1d"/>
+      <stop offset="1" stop-color="#201a10"/>
+    </linearGradient>
+    <pattern id="voz-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#ffffff" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <filter id="voz-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="720" height="480" fill="url(#voz-bg)"/>
+  <rect width="720" height="480" fill="url(#voz-grid)"/>
+  <g fill="#e8c37a">
+    <g opacity=".9" filter="url(#voz-glow)">
+      <rect x="120" y="228" width="8" height="24" rx="4"/><rect x="138" y="212" width="8" height="56" rx="4"/>
+      <rect x="156" y="196" width="8" height="88" rx="4"/><rect x="174" y="218" width="8" height="44" rx="4"/>
+      <rect x="192" y="184" width="8" height="112" rx="4"/><rect x="210" y="204" width="8" height="72" rx="4"/>
+      <rect x="228" y="168" width="8" height="144" rx="4"/><rect x="246" y="198" width="8" height="84" rx="4"/>
+      <rect x="264" y="176" width="8" height="128" rx="4"/><rect x="282" y="214" width="8" height="52" rx="4"/>
+      <rect x="300" y="190" width="8" height="100" rx="4"/><rect x="318" y="206" width="8" height="68" rx="4"/>
+      <rect x="336" y="224" width="8" height="32" rx="4"/><rect x="354" y="200" width="8" height="80" rx="4"/>
+      <rect x="372" y="214" width="8" height="52" rx="4"/><rect x="390" y="234" width="8" height="12" rx="4"/>
+    </g>
+    <g transform="translate(516 192)" fill="none" stroke="#e8c37a" stroke-width="2">
+      <rect x="0" y="0" width="58" height="96" rx="29"/>
+      <path d="M-18 56v8a47 47 0 0 0 94 0v-8" stroke-linecap="round"/>
+      <path d="M29 111v22M6 133h46" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(474 300)" fill="none" stroke="#e8c37a" stroke-opacity=".55" stroke-width="1.5">
+      <path d="M0 30a56 56 0 0 1 56-56" stroke-linecap="round"/>
+      <path d="m48-34 8 8-8 8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g font-family="'DM Mono', ui-monospace, monospace" font-size="12" letter-spacing="1.8" opacity=".8">
+      <text x="88" y="340">VOZ CLONADA</text>
+      <text x="88" y="364" fill="#e8c37a" opacity=".55">POCKET TTS · CPU</text>
+    </g>
+    <g font-family="'DM Mono', ui-monospace, monospace" font-size="11" fill="#e8c37a" opacity=".55">
+      <text x="470" y="404">REFERENCIA · 20 S</text>
+      <text x="470" y="426">SALIDA · WAV</text>
+    </g>
+  </g>
+  <g font-family="'DM Mono', ui-monospace, monospace" fill="#ffffff" opacity=".34" font-size="11" letter-spacing="2.4">
+    <text x="34" y="40">VOZ LOCAL</text>
+    <text x="686" y="448" text-anchor="end">CLONACIÓN · SIN API</text>
+  </g>
+</svg>

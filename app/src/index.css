@@ -130,3 +130,54 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
 .core span{font-size:25px;letter-spacing:-1.6px}
 .core .brand-dot{color:#e78365}
 @media(max-width:360px){.hero{grid-template-columns:minmax(0,1fr)}.hero h1{font-size:40px}.topbar{padding-inline:14px}.wordmark{font-size:21px}.topbar nav{gap:8px}}
+
+/* Product and local-AI groups inside the projects section. */
+.project-group-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;padding:0 0 13px;margin:0 0 18px;border-bottom:1px solid #d3d5cd}
+.project-group-title{font:500 10px var(--mono);letter-spacing:.12em;color:#59635f;margin:0}
+.project-group-range{font:10px var(--mono);letter-spacing:.1em;color:#8a918c;margin:0;white-space:nowrap}
+.project-group-head-ai{margin-top:62px;align-items:center}
+.project-group-note{font-size:13px;color:var(--muted);margin:6px 0 0}
+.project-card.gold .project-visual{background:radial-gradient(circle at 50% 42%,#3b301f,#1b1710 72%)}
+.project-card.gold .project-mark{color:#e0bd72}
+
+.ai-project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.ai-card{display:flex;flex-direction:column;min-width:0;background:var(--paper);border:1px solid #dcddd6;transition:border-color .3s,box-shadow .3s}
+.ai-card:hover{border-color:#bdc3b7;box-shadow:0 12px 32px #1721260c}
+.ai-visual{position:relative;display:block;aspect-ratio:16/10;overflow:hidden;background:#151a1b}
+.ai-visual img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .55s cubic-bezier(.22,1,.36,1)}
+.ai-card:hover .ai-visual img{transform:scale(1.035)}
+.ai-visual::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,#0000004d);pointer-events:none}
+.ai-info{display:flex;flex-direction:column;align-items:flex-start;flex:1;padding:24px 25px 21px}
+.ai-info h3{font:700 24px var(--display);letter-spacing:-.045em;margin:0 0 10px}
+.ai-info .project-description{font-size:13px;line-height:1.7;margin:0 0 14px;max-width:none}
+.ai-info .project-detail{font-size:11.5px;margin:0 0 16px;max-width:none}
+.ai-info .tag-list{padding-bottom:16px}
+.ai-info .project-link{margin-top:auto}
+.ai-card.tone-violet{border-top:2px solid #8a6bc4}
+.ai-card.tone-blue{border-top:2px solid #5f93a8}
+.ai-card.tone-teal{border-top:2px solid #4c9f8c}
+.ai-card.tone-rose{border-top:2px solid #c97b86}
+.ai-card.tone-amber{border-top:2px solid #ba9651}
+.ai-card.tone-lilac{border-top:2px solid #9c7bb5}
+.ai-card.tone-green{border-top:2px solid #6f9b7c}
+.project-link-private{color:#8a918c;cursor:default;gap:8px}
+.project-link-private:hover{color:#8a918c}
+.project-link-private:hover svg{transform:none}
+.visual-arrow-private{color:#ffffffa6}
+.visual-arrow-private svg{width:14px}
+.ai-card:last-child{grid-column:1/-1;display:grid;grid-template-columns:1.02fr .98fr}
+.ai-card:last-child .ai-visual{aspect-ratio:auto;min-height:300px;height:100%}
+.ai-card:last-child .ai-info{justify-content:center;padding:32px 38px}
+@media(max-width:900px){
+  .ai-project-grid{grid-template-columns:1fr}
+  .ai-card:last-child{grid-template-columns:1fr}
+  .ai-card:last-child .ai-visual{aspect-ratio:16/10;min-height:0}
+  .ai-card:last-child .ai-info{padding:24px 25px 21px}
+}
+@media(max-width:760px){
+  .project-group-head-ai{margin-top:46px}
+  .project-group-note{font-size:12px;max-width:210px}
+  .ai-info{padding:22px 20px 20px}
+  .ai-info h3{font-size:22px}
+}
+

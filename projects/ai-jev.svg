@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480" role="img" aria-label="Modelos de decisión Jev: Choice, Score y Noul">
+  <defs>
+    <linearGradient id="jev-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#173733"/>
+      <stop offset="1" stop-color="#0d1f1d"/>
+    </linearGradient>
+    <pattern id="jev-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#ffffff" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <filter id="jev-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="720" height="480" fill="url(#jev-bg)"/>
+  <rect width="720" height="480" fill="url(#jev-grid)"/>
+  <g font-family="'DM Mono', ui-monospace, monospace">
+    <g transform="translate(138 236)">
+      <circle r="48" fill="#0b1917" stroke="#7fd6c2" stroke-opacity=".6" stroke-width="1.5"/>
+      <path d="M-20 0h40M0-20v40" stroke="#7fd6c2" stroke-opacity=".35"/>
+      <text y="5" fill="#c8f3e9" font-size="13" text-anchor="middle">STATE</text>
+    </g>
+    <g fill="none" stroke="#7fd6c2" stroke-opacity=".4" stroke-width="1.4">
+      <path d="M192 216h94M192 236h94M192 256h94"/>
+      <path d="M286 216h38M286 236h38M286 256h38"/>
+    </g>
+    <g>
+      <g transform="translate(330 176)">
+        <rect width="250" height="58" rx="6" fill="#12302c" stroke="#7fd6c2" stroke-opacity=".35"/>
+        <text x="18" y="23" fill="#c8f3e9" font-size="12" letter-spacing="1.5">CHOICE</text>
+        <rect x="18" y="34" width="150" height="6" rx="3" fill="#7fd6c2" opacity=".2"/>
+        <rect x="18" y="34" width="118" height="6" rx="3" fill="#7fd6c2"/>
+        <text x="228" y="41" fill="#7fd6c2" font-size="11" text-anchor="end">.79</text>
+      </g>
+      <g transform="translate(330 246)">
+        <rect width="250" height="58" rx="6" fill="#12302c" stroke="#7fd6c2" stroke-opacity=".35"/>
+        <text x="18" y="23" fill="#c8f3e9" font-size="12" letter-spacing="1.5">SCORE</text>
+        <rect x="18" y="34" width="150" height="6" rx="3" fill="#7fd6c2" opacity=".2"/>
+        <rect x="18" y="34" width="86" height="6" rx="3" fill="#7fd6c2"/>
+        <text x="228" y="41" fill="#7fd6c2" font-size="11" text-anchor="end">.63</text>
+      </g>
+      <g transform="translate(330 316)">
+        <rect width="250" height="58" rx="6" fill="#12302c" stroke="#7fd6c2" stroke-opacity=".35"/>
+        <text x="18" y="23" fill="#c8f3e9" font-size="12" letter-spacing="1.5">NOUL</text>
+        <rect x="18" y="34" width="150" height="6" rx="3" fill="#7fd6c2" opacity=".2"/>
+        <rect x="18" y="34" width="44" height="6" rx="3" fill="#7fd6c2"/>
+        <text x="228" y="41" fill="#7fd6c2" font-size="11" text-anchor="end">.31</text>
+      </g>
+    </g>
+    <g transform="translate(138 236)" filter="url(#jev-glow)">
+      <circle r="7" fill="#7fd6c2"/>
+    </g>
+  </g>
+  <g font-family="'DM Mono', ui-monospace, monospace" fill="#ffffff" opacity=".34" font-size="11" letter-spacing="2.4">
+    <text x="34" y="40">DECISIONES TIPADAS</text>
+    <text x="686" y="448" text-anchor="end">JEV · PROBABILIDAD · CONFIANZA</text>
+  </g>
+</svg>
